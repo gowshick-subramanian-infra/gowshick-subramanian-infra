@@ -61,7 +61,12 @@ I look after Red Hat OpenShift 4.x clusters in production across hybrid cloud. W
 
 ## How I troubleshoot
 
-**Check the impact → read the events and logs → find the root cause → fix → verify → document**
+1. **Impact:** who is affected, and since when?
+2. **Changes:** what was deployed, upgraded or edited just before?
+3. **Evidence:** events, logs and metrics before any guess
+4. **Fix:** one change at a time, with a way to roll back
+5. **Verify:** test it the way a user would
+6. **Prevent:** write it down and add an alert
 
 <p align="center">
   <img src="assets/follow-the-request.png" alt="Follow the request: check the Route or Ingress, Service, Pod, Container, Node and Platform in turn, and stop at the first wrong answer" width="860">
