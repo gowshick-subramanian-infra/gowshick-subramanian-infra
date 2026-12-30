@@ -63,19 +63,16 @@ I look after Red Hat OpenShift 4.x clusters in production across hybrid cloud. W
 
 **Restore service first, then find the root cause. Trust evidence over guesses.**
 
-| Step | What I ask or do | Command or action |
-|---|---|---|
-| **1.&nbsp;Impact** | Who is affected, and since when? Is it one pod, one node or the whole cluster? | `kubectl get pods -A -o wide`<br>`kubectl get nodes` |
-| **2.&nbsp;Changes** | What was deployed, upgraded or edited just before? | `kubectl rollout history deploy/<name>`<br>`oc get clusterversion` |
-| **3.&nbsp;Restore** | Can I roll back safely while I investigate? | Revert in Git, or<br>`kubectl rollout undo deploy/<name>` |
-| **4.&nbsp;Analyse** | **Describe:** state, exit code, probes and limits<br>**Events:** scheduling, image and volume errors<br>**Logs:** the last lines before the crash<br>**Metrics:** CPU and memory | `kubectl describe pod <pod>`<br>`kubectl events --for pod/<pod>`<br>`kubectl logs <pod> --previous`<br>`kubectl top pod <pod>` |
-| **5.&nbsp;Fix** | Change one thing at a time, with a way to undo it. | `kubectl diff -f <file>` |
-| **6.&nbsp;Verify** | Test it the way a user would. | `kubectl rollout status deploy/<name>`<br>`curl -I https://<app-url>` |
-| **7.&nbsp;Prevent** | How do we stop it happening again? | Write it down and add an alert |
-
-<p align="center">
-  <img src="assets/follow-the-request.png" alt="Follow the request: check the Route or Ingress, Service, Pod, Container, Node and Platform in turn, and stop at the first wrong answer" width="860">
-</p>
+| Step | What I ask or do |
+|---|---|
+| **1.&nbsp;Impact** | Who is affected, and since when? Is it one pod, one node or the whole cluster? |
+| **2.&nbsp;Changes** | What was deployed, upgraded or edited just before? |
+| **3.&nbsp;Restore** | Can I roll back safely while I investigate? |
+| **4.&nbsp;Analyse** | **Describe:** state, exit code, probes and limits<br>**Events:** scheduling, image and volume errors<br>**Logs:** the last lines before the crash<br>**Metrics:** CPU and memory |
+| **5.&nbsp;Fix** | Change one thing at a time, with a way to undo it. |
+| **6.&nbsp;Verify** | Test it the way a user would. |
+| **7.&nbsp;Prevent** | How do we stop it happening again? Add an alert. |
+| **8.&nbsp;Document** | Document the analysis: the symptom, evidence, root cause and fix. |
 
 ---
 
