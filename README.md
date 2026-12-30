@@ -19,7 +19,7 @@
 ![Hybrid Cloud](https://img.shields.io/badge/Hybrid_Cloud-AWS_%2B_Azure_Arc-303A4A)
 ![AI](https://img.shields.io/badge/AI%2FML-GPU_infra-303A4A)
 
-I have 7 years of experience deploying and running platforms, including AI/ML workloads. As an OpenShift administrator, I maintain and upgrade Red Hat OpenShift 4.x clusters, troubleshoot critical incidents, and keep production available across AWS and hybrid cloud. I deploy through GitOps and CI/CD.
+I look after Red Hat OpenShift 4.x clusters in production across hybrid cloud. When something breaks, I trace it to the root cause and fix it, and between incidents I handle upgrades and routine maintenance. My 7 years in the field also cover Linux administration and AWS DevOps, working with EKS, CI/CD pipelines, infrastructure as code and GitOps deployments. I'm a Certified Kubernetes Administrator (CKA) and an AWS Certified Solutions Architect – Associate.
 
 ---
 
@@ -62,6 +62,10 @@ I have 7 years of experience deploying and running platforms, including AI/ML wo
 ## How I troubleshoot
 
 **Check the impact → read the events and logs → find the root cause → fix → verify → document**
+
+<p align="center">
+  <img src="assets/follow-the-request.png" alt="Follow the request: check the Route or Ingress, Service, Pod, Container, Node and Platform in turn, and stop at the first wrong answer" width="860">
+</p>
 
 ---
 
