@@ -59,6 +59,7 @@ I look after Red Hat OpenShift 4.x clusters in production across hybrid cloud. W
 | [**openshift-command-handbook**](https://github.com/gowshick-subramanian-infra/openshift-command-handbook) | Everyday `oc` commands for OpenShift 4.x, grouped by the job you're doing |
 | [**cka-exam-preparation-notes**](https://github.com/gowshick-subramanian-infra/cka-exam-preparation-notes) | CKA notes and practice, folder by folder: YAML, broken apps to fix, and ten timed tasks with a checking script |
 | [**openshift-lab-notes**](https://github.com/gowshick-subramanian-infra/openshift-lab-notes) | OpenShift administration notes and practice labs, starting with DO180 |
+| [**ai-platform-lab**](https://github.com/gowshick-subramanian-infra/ai-platform-lab) | My home lab for testing AI models on Kubernetes and OpenShift |
 
 ---
 
