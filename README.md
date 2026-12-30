@@ -2,28 +2,28 @@
   <img src="assets/terminal-intro.svg" alt="Linux terminal intro: Gowshick Subramanian, Senior Platform Engineer, OpenShift, Kubernetes, Linux, AWS, CI/CD, GitOps, hybrid cloud, AI/ML and GPU infrastructure" width="860">
 </p>
 
-# Hi, I'm Gowshick Subramanian 👋
+# Hi, I'm Gowshick Subramanian
 
 ### Senior Platform Engineer
 
 **OpenShift · Kubernetes · Linux · AWS · CI/CD · GitOps · Hybrid Cloud · AI/ML & GPU Infra**
 
-![CKA](https://img.shields.io/badge/Certified-CKA-326CE5)
-![AWS Certified](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900)
-![OpenShift](https://img.shields.io/badge/OpenShift-4.x-EE0000)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-EKS_%7C_AKS-326CE5)
-![AWS](https://img.shields.io/badge/AWS-ROSA-FF9900)
-![Linux](https://img.shields.io/badge/Linux-Administration-2F9E44)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipelines-1971C2)
-![GitOps](https://img.shields.io/badge/GitOps-Deployments-9C36B5)
-![Hybrid Cloud](https://img.shields.io/badge/Hybrid_Cloud-AWS_%2B_Azure_Arc-5F3DC4)
-![AI](https://img.shields.io/badge/AI%2FML-GPU_infra-0C8599)
+![CKA](https://img.shields.io/badge/Certified-CKA-C92A2A)
+![AWS Certified](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-C92A2A)
+![OpenShift](https://img.shields.io/badge/OpenShift-4.x-C92A2A)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-EKS_%7C_AKS-303A4A)
+![AWS](https://img.shields.io/badge/AWS-ROSA-303A4A)
+![Linux](https://img.shields.io/badge/Linux-Administration-303A4A)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipelines-303A4A)
+![GitOps](https://img.shields.io/badge/GitOps-Deployments-303A4A)
+![Hybrid Cloud](https://img.shields.io/badge/Hybrid_Cloud-AWS_%2B_Azure_Arc-303A4A)
+![AI](https://img.shields.io/badge/AI%2FML-GPU_infra-303A4A)
 
 I have 7 years of experience deploying and running platforms, including AI/ML workloads. As an OpenShift administrator, I maintain and upgrade Red Hat OpenShift 4.x clusters, troubleshoot critical incidents, and keep production available across AWS and hybrid cloud. I deploy through GitOps and CI/CD.
 
 ---
 
-## 💼 What I do
+## What I do
 
 - **Administer OpenShift:** handle cluster maintenance, version upgrades and troubleshooting for OCP 4.x across multiple environments.
 - **Run OpenShift and Kubernetes on AWS:** manage ROSA and EKS clusters, and deploy applications with Helm.
@@ -33,7 +33,7 @@ I have 7 years of experience deploying and running platforms, including AI/ML wo
 
 ---
 
-## 🧰 Tech stack
+## Tech stack
 
 | Area | Tools |
 |---|---|
@@ -50,7 +50,7 @@ I have 7 years of experience deploying and running platforms, including AI/ML wo
 
 ---
 
-## 🔧 Featured work
+## Featured work
 
 | Repo | What you'll find |
 |---|---|
@@ -59,12 +59,12 @@ I have 7 years of experience deploying and running platforms, including AI/ML wo
 
 ---
 
-## 🩺 How I troubleshoot
+## How I troubleshoot
 
 **Check the impact → read the events and logs → find the root cause → fix → verify → document**
 
 ---
 
-## 📫 Connect
+## Connect
 
 **LinkedIn:** [www.linkedin.com/in/gowshick-subramanian-openshift-aws](https://www.linkedin.com/in/gowshick-subramanian-openshift-aws)
