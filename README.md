@@ -54,8 +54,11 @@ I look after Red Hat OpenShift 4.x clusters in production across hybrid cloud. W
 
 | Repo | What you'll find |
 |---|---|
+| [**platform-engineering-notes**](https://github.com/gowshick-subramanian-infra/platform-engineering-notes) | Kubernetes, OpenShift and infrastructure topics in plain words, with animated drawings: concepts, how-to pages and production issues |
+| [**kubernetes-command-handbook**](https://github.com/gowshick-subramanian-infra/kubernetes-command-handbook) | Everyday `kubectl` commands, grouped by the job you're doing |
+| [**openshift-command-handbook**](https://github.com/gowshick-subramanian-infra/openshift-command-handbook) | Everyday `oc` commands for OpenShift 4.x, grouped by the job you're doing |
 | [**cka-exam-preparation-notes**](https://github.com/gowshick-subramanian-infra/cka-exam-preparation-notes) | CKA notes and practice, folder by folder: YAML, broken apps to fix, and ten timed tasks with a checking script |
-| [**openshift-banking-reference-platform**](https://github.com/gowshick-subramanian-infra/openshift-banking-reference-platform) | Reference implementation of a production-style OpenShift platform for a fictional banking environment |
+| [**openshift-lab-notes**](https://github.com/gowshick-subramanian-infra/openshift-lab-notes) | OpenShift administration notes and practice labs, starting with DO180 |
 
 ---
 
